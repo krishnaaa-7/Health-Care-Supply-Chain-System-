@@ -1,0 +1,4 @@
+order_id,product,supplier,quantity,price,order_date
+1,Gloves,MedSupplyCo,100,2.5,2024-01-01
+2,Masks,HealthPro,200,1.2,2024-01-02
+3,Syringes,MedSupplyCo,150,0.8,2024-01-03
